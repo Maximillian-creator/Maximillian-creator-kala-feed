@@ -37,6 +37,24 @@
     <url>https://www.kalahealth.nl/product/shilajit/?attribute_pa_aantal=60-capsules</url>
   </product>
   <product>
+    <sku>KALA-49520</sku>
+    <sku_bron>toegekend</sku_bron>
+    <barcode/>
+    <title>Abonnement</title>
+    <variant_title>Standaard</variant_title>
+    <handle>kala-health-abonnement</handle>
+    <option1>Standaard</option1>
+    <price>39.95</price>
+    <cost>18.33</cost>
+    <kostprijs_bron>aanname: 50% marge volgens de vertegenwoordiger, niet op factuur gecontroleerd</kostprijs_bron>
+    <btw>9</btw>
+    <compare_at_price/>
+    <available>true</available>
+    <voorraad>op-voorraad</voorraad>
+    <in_actie>false</in_actie>
+    <url>https://www.kalahealth.nl/product/abonnement/</url>
+  </product>
+  <product>
     <sku>1800605</sku>
     <sku_bron>leverancier</sku_bron>
     <barcode/>
