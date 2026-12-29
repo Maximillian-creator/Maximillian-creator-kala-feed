@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <products>
   <product>
+    <sku>1800802</sku>
+    <sku_bron>leverancier</sku_bron>
+    <barcode/>
+    <title>Saffraan affron® Capsules 28 mg</title>
+    <variant_title>Standaard</variant_title>
+    <handle>kala-health-saffraan-affron-capsules-28-mg</handle>
+    <option1>Standaard</option1>
+    <price>29.95</price>
+    <cost>13.74</cost>
+    <kostprijs_bron>aanname: 50% marge volgens de vertegenwoordiger, niet op factuur gecontroleerd</kostprijs_bron>
+    <btw>9</btw>
+    <compare_at_price/>
+    <available>true</available>
+    <voorraad>op-voorraad</voorraad>
+    <in_actie>false</in_actie>
+    <url>https://www.kalahealth.nl/product/saffraan-affron-capsules/</url>
+  </product>
+  <product>
     <sku>1600605</sku>
     <sku_bron>leverancier</sku_bron>
     <barcode/>
